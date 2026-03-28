@@ -1,0 +1,19 @@
+.box {
+  width: 100px;
+  height: 50px;
+  background-color: aqua;
+  margin-top: 10px;
+}
+
+.box1 {
+  background-image: linear-gradient(
+    270deg,
+    rgb(210, 27, 65) 0%,
+    rgb(216, 65, 74) 16.667%,
+    rgb(221, 103, 83) 33.33%,
+    rgb(226, 141, 83) 50%,
+    rgb(231, 179, 92) 66.667%,
+    rgb(237, 217, 101) 83.33%,
+    rgb(243, 255, 111) 100%
+  );
+}

@@ -1,0 +1,10 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    padding: 2%;
+    border: 2px solid blue;
+    outline: 10px solid blanchedalmond;
+    outline-offset: 10px;
+    margin: 40px;
+}

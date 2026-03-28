@@ -1,0 +1,39 @@
+body {
+  font-size: 62.5%;
+}
+
+.box {
+  width: 12rem;
+  height: 12rem;
+  background-color: yellow;
+  overflow: auto;
+}
+
+.main {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+
+/* Độ rộng thanh lăn */
+.box::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+/* Nền thanh lăn */
+.box::-webkit-scrollbar-track{
+    width: 0.2rem;
+    border-radius: 0.1rem;
+    background: rgba(0, 0, 255, 0.401);
+}
+
+/* Khối lăn */
+.box::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.179);
+    border-radius: 0.1rem;
+}
+
+/* Chỏ vào khối lăn */
+.box::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.316);
+}

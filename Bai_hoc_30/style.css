@@ -1,0 +1,39 @@
+/* chọn tất cả thẻ */
+* {
+    color: blue;
+}
+
+/* chọn riêng class có hai tên trở lên */
+.demo.demo1{
+    color: blueviolet;
+}
+
+/* chọn phần tử theo ý muốn */
+h3,li{
+    color: darkgreen;
+}
+
+/* chọn phần tử liền kề phần tử hoặc tên class */
+h1 + h2{
+    color: brown;
+}
+
+/* chọn tất cả phần tử sau phần tử chỉ định */
+h2 ~ p{
+    color: red;
+}
+
+/* cỉ tác động đến phần tử con của nó */
+div.demo > p{
+    color: burlywood;
+}
+
+/* chọn tất cả phần tử kể cả phần tử cháu chít */
+div.demo1 p{
+    color: lime;
+}
+
+/* chọn tất cả thẻ có class chỉ định */
+div.demo {
+    font-style: italic;
+}

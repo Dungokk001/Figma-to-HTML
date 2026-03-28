@@ -1,0 +1,56 @@
+body{
+    font-family: "Roboto", sans-serif;
+    font-size: 62.5%;
+}
+
+p{
+    font-family: "Quicksand", sans-serif;
+    line-height: 1.5;
+}
+
+h1{
+    height: 3.5rem;
+    width: 7rem;
+    text-align: center;
+    background-color: yellow;
+    border-radius: 5rem;
+    border: 0.1rem solid rgb(63, 63, 175);
+    line-height: 3.5rem;
+    display: inline-block;
+}
+
+header{
+    margin: 0 auto;
+    width: 20rem;
+    height: 3rem;
+    border: 0.01rem solid black;
+    text-align: center;
+}
+
+a[style~="menu"]{
+    text-align: center;
+    text-decoration: none;
+    margin: 0.8rem 0.5rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 5rem;
+    color: black;
+    display: inline-block;
+}
+
+a[style~="menu1"]:hover {
+    padding: 0.3rem 0.7rem;
+    border-radius: 5rem;
+    background-color: rgb(255, 22, 22);
+}
+
+a[style~="menu2"]:hover {
+    padding: 0.3rem 0.7rem;
+    border-radius: 5rem;
+    background-color: rgb(236, 255, 22);
+}
+
+a[style~="menu3"]:hover {
+    padding: 0.3rem 0.7rem;
+    border-radius: 5rem;
+    background-color: rgb(111, 255, 22);
+}

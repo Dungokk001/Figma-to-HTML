@@ -1,0 +1,10 @@
+.container {
+    display: flex;
+    background-color: aquamarine;
+}
+
+.box {
+    background-color: aqua;
+    border: 1px solid black;
+    flex: 1 1 100px;
+}

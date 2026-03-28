@@ -1,0 +1,23 @@
+.box {
+  width: 200px;
+  height: 200px;
+  background: url(./ava.png) center/cover no-repeat;
+  /* clip-path: circle(50% at 0% 0%); */
+  /* clip-path: inset(20px 40px 50px 60px); */
+  /* clip-path: inset(20px round 10px 100px); */
+  /* clip-path: polygon(
+    33.33% 0%,
+    66.67% 0%,
+    66.67% 33.33%,
+    100% 33.33%,
+    100% 66.67%,
+    66.67% 66.67%,
+    66.67% 100%,
+    33.33% 100%,
+    33.33% 66.67%,
+    0 66.67%,
+    0 33.37%,
+    33.33% 33.33%
+  ); */
+  /* border-radius: 10px; */
+}

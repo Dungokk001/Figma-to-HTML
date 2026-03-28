@@ -1,0 +1,13 @@
+h2.demo{
+    color: red;
+    font-size: 20px;
+}
+
+p.demo{
+    color: brown;
+    font-size: 30px;
+}
+
+* {
+    color: blue;
+}

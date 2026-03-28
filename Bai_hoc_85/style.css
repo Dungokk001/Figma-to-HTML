@@ -1,0 +1,46 @@
+:root {
+    --box-height: 100px;
+    --box-color: aquamarine;
+}
+
+.box1 {
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-top: 10px;
+}
+
+.box2 {
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-top: 10px;
+}
+
+.box3 {
+    height: var(--box-height);
+    background-color: var(--box-color);
+    margin-top: 10px;
+}
+
+.box4 {
+    height: var(--box-height, 100px);
+    background-color: var(--box-color, red);
+    margin-top: 10px;
+}
+/* 
+.box1 {
+    height: 100px;
+    background-color: aquamarine;
+    margin-top: 10px;
+}
+
+.box2 {
+    height: 100px;
+    background-color: aquamarine;
+    margin-top: 10px;
+}
+
+.box3 {
+    height: 100px;
+    background-color: aquamarine;
+    margin-top: 10px;
+} */

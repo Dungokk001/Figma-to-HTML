@@ -1,0 +1,24 @@
+.box {
+    counter-reset: selection;
+    padding-left: 20px;
+}
+
+h2 {
+    /* Tăng biến đếm lên 1 */
+    counter-increment: selection;
+    counter-reset: count;
+}
+
+h2::before {
+    content: "Phần " counter(selection) ": ";
+    color: red;
+}
+
+h3 {
+    counter-increment: count;
+}
+
+h3::before {
+    content: counter(selection) "." counter(count) ". ";
+    color: brown;
+}

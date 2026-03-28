@@ -1,0 +1,16 @@
+/* p:first-child{
+    color: aqua;
+} */
+
+/* p:last-child{
+    color: red;
+    font-size: 20px;
+} */
+
+/* p:nth-child(3){
+    color: brown;
+} */
+
+p:nth-child(3n+1){
+    color: red;
+}

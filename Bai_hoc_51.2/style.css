@@ -1,0 +1,25 @@
+div {
+    background-color: bisque;
+    margin: 0 auto;
+    padding: 20px;
+    width: 60%;
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    background-color: aquamarine;
+    padding: 2% 8%;
+    border: 1px solid black;
+    border-radius: 100px;
+    color: #000;
+    display: inline-block;
+}
+
+a:first-child {
+    margin-right: 10%;
+}
+
+a:hover {
+    background-color: rgb(44, 174, 164);
+}

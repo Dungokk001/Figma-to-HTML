@@ -1,0 +1,50 @@
+/* .parent{
+    width: 80vw;
+    height: 80vh;
+    background-color: aqua;
+}
+
+.child{
+    width: 50vw;
+    height: 50vh;
+    background-color: yellow;
+} */
+
+/* .child{
+    width: 10em;
+    height: 10em;
+    background-color: aquamarine;
+}
+
+.parent{
+    font-size: 2em;
+} */
+
+/* html {
+    font-size: 10px;
+}
+
+.child {
+    font-size: 2rem;
+    width: 2rem;
+    height: 2rem;
+    background-color: aquamarine;
+} */
+
+html {
+    font-size: 62.5%;
+}
+
+h1{
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.box {
+    width: 10rem;
+    height: 10rem;
+    background-color: aqua;
+}

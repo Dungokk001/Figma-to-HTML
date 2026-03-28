@@ -1,0 +1,15 @@
+.box {
+    width: 30%;
+    background-color: aquamarine;
+    border: 1px solid black;
+}
+
+.container {
+    height: 300px;
+    display: flex;
+    background-color: aqua;
+    flex-flow: wrap row-reverse;
+    /* flex-direction: row; */
+    /* flex-direction: column-reverse; */
+    /* justify-content: flex-start; */
+}

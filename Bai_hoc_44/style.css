@@ -1,0 +1,58 @@
+/* .avatar{
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    margin-left: -50px;
+}
+
+.avatar:first-child{
+    margin-left: 0;
+}
+
+.content{
+    background-color: yellow;
+    margin: 0 auto;
+    width: 500px;
+    text-align: center;
+    padding: 10px;
+} */
+
+.box{
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    border: 5px solid #ddd;
+}
+
+.box1{
+    margin-bottom: 50px;
+}
+
+.box2{
+    margin-top: 70px;
+}
+/* 
+div {
+  background-color: yellow;
+  padding: 15px;
+  width: 300px;
+  margin: 0 auto;
+} */
+
+/* margin collapse không bị chiều ngang */
+/* .item {
+  background-color: black;
+  color: white;
+  padding: 5px;
+  border: 2px solid cyan;
+  border-radius: 20px;
+}
+
+.item1 {
+  margin-right: 10px;
+}
+
+.item2 {
+  margin-left: 20px;
+} */

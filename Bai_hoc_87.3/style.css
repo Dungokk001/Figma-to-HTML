@@ -1,0 +1,28 @@
+/* .main {
+    margin: 10rem;
+    font-size: 6rem;
+    position: relative;
+}
+
+.fa-regular {
+
+}
+
+.mess-number {
+    position: absolute;
+    top: 0;
+    left: 5rem;
+    font-size: 2rem;
+    width: 10rem;
+    height: 2.5rem;
+    line-height: 2.5rem;
+    border-radius: 30px;
+    text-align: center;
+    display: inline-block;
+    color: white;
+    background-color: red;
+} */
+
+table {
+    border: 1px solid ;
+}

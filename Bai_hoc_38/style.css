@@ -1,0 +1,19 @@
+*{
+    color:aqua;
+}
+
+h2{
+    color: aquamarine;
+}
+
+.demo{
+    color: black !important;
+}
+
+h2:first-child{
+    color: blue;
+}
+
+h2:last-child{
+    color: blueviolet;
+}

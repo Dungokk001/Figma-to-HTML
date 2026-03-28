@@ -1,0 +1,22 @@
+body{
+    font-size: 62.5%;
+}
+
+strong{
+    /* letter-spacing: 1rem; */
+    /* word-spacing: 0.5rem; */
+    /* text-align: justify; */
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: overline;
+
+    text-decoration: line-through solid rgb(255, 0, 0);
+}
+
+p{
+    text-indent: 1rem;
+    text-align: justify;
+    background-color: yellow;
+    /* white-space: pre-line; */
+    word-break: break-all;
+}

@@ -1,0 +1,12 @@
+body{
+    background-image: url(./img/br.jpg);
+}
+
+h2{
+    color: crimson;
+    /* opacity: 30%; */
+
+    /* display: none; */
+    visibility: hidden; /* ẩn */
+    visibility: visible; /* hiện */
+}

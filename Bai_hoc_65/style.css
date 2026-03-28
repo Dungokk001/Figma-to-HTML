@@ -1,0 +1,31 @@
+body {
+  font-size: 62.5%;
+}
+
+div {
+  margin: 0 auto;
+  width: 15rem;
+  text-align: center;
+  background-color: yellow;
+
+}
+
+a[href] {
+  font-size: 2rem;
+  text-decoration: none;
+  color: black;
+}
+a[href]:hover {
+  text-shadow: 0.1rem 0rem 0.2rem black;
+}
+
+.box {
+  width: 14rem;
+  height: 10rem;
+  padding: 0.2rem 0.1rem;
+  border: 0.01rem solid;
+  margin-left: 0.4rem;
+  background-color: greenyellow;
+  text-align: justify;
+  overflow: auto;
+}

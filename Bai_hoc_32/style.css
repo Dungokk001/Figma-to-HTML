@@ -1,0 +1,18 @@
+a[title~="Link1"]{
+    color: red;
+}
+a[title~="Link2"]{
+    color: brown;
+}
+a[title*="pp"]{
+    color: green;
+}
+[title|="pup"]{
+    font-size: 30px;
+}
+[title^="pic"]{
+    font-size: 30px;
+}
+[title$="pic"]{
+    font-size: 50px;
+}

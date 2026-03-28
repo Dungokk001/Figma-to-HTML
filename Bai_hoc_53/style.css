@@ -1,0 +1,9 @@
+.box{
+    background-color: yellow;
+    width: 60%;
+}
+
+.box-child{
+    background-color: aqua;
+    width: 50%;
+}

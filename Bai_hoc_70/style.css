@@ -1,0 +1,6 @@
+.box {
+    height: 100vh;
+    background-image: url(./anh_nen.jpg);
+    background-size: contain;
+    background-size: cover;
+}

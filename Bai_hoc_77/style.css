@@ -1,0 +1,42 @@
+.box {
+    width: 200px;
+    height: 200px;
+    border: 50px dotted yellow;
+    padding: 50px;
+
+    /* background-color: #fff; */
+    /* background-image: url(./1.PNG); */
+    /* background-position: bottom; */
+    /* background-position: top;
+    background-position: left;
+    background-position: right;
+    background-position: top left;
+    background-position: top right;
+    background-position: bottom left;
+    background-position: bottom right;
+    background-position: center; */
+
+    /* background-size: cover; */
+    /* background-repeat: repeat; */
+    /* background-repeat: no-repeat; */
+
+    /* background-origin: content-box; */
+
+    /* background-clip: border-box; */
+    /* background-clip: padding-box; */
+    /* background-clip: content-box; */
+    
+    /* background-attachment: fixed; */
+    /* background: bg-color bg-image position/bg-size bg-repeat bg-origin bg-clip bg-attachment initial|inherit; */
+    background: url(./1.PNG) center / contain no-repeat border-box padding-box fixed;
+}
+
+p{
+    width: 300px;
+    height: 300px;
+    background-color: aqua;
+    background-image: url(./1.PNG);
+    overflow: auto;
+    background-attachment: local;
+    background-position: center;
+}

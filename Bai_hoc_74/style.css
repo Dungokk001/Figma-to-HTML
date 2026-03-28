@@ -1,0 +1,19 @@
+.box {
+    width: 95vw;
+    height: 295px;
+    background-image: url(./image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: local;
+}
+
+.test_local {
+    width: 95vw;
+    height: 200px;
+    background-image: url(./image.png);
+    background-size: 95vw;
+    scroll-behavior: auto;
+    overflow: auto;
+    background-attachment: local;
+}

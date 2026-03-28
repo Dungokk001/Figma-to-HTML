@@ -1,0 +1,15 @@
+.div_elm:empty {
+  background-color: aqua;
+  width: 200px;
+  height: 200px;
+}
+
+.div_elm {
+  background-color: #affbf6;
+  width: 200px;
+  height: 200px;
+}
+
+h2:target {
+  color: red;
+}
